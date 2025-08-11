@@ -1,0 +1,33 @@
+h1{
+    color:blueviolet;
+    font-style: italic;
+    background-color: antiquewhite;
+    text-shadow: rgb(255, 179, 244) 2px 2px;
+}
+h3{
+    font-style: italic;
+}
+body{
+    background-color: burlywood;
+    background-image: url("background_image.avif");
+    background-size: cover;
+}
+ul li{
+    color: blueviolet;
+    font-weight: bold;
+    font-style: italic
+}
+.logo {
+    position: relative;
+    top: 10px;
+    left: 10px;
+    width: 100px; 
+    height: auto;
+}
+
+.logo img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
