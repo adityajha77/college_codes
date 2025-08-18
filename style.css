@@ -1,33 +1,115 @@
-h1{
-    color:blueviolet;
-    font-style: italic;
-    background-color: antiquewhite;
-    text-shadow: rgb(255, 179, 244) 2px 2px;
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:ital@1&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-h3{
-    font-style: italic;
-}
-body{
-    background-color: burlywood;
+
+/* Body Styling */
+body {
+    font-family: 'Roboto', sans-serif;
     background-image: url("background_image.avif");
     background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #333;
+    padding: 20px;
 }
-ul li{
-    color: blueviolet;
-    font-weight: bold;
-    font-style: italic
-}
+
+/* Logo Styling */
 .logo {
-    position: relative;
-    top: 10px;
-    left: 10px;
-    width: 100px; 
-    height: auto;
+    text-align: left;
+    margin: 20px;
 }
 
 .logo img {
-    width: 100%;
-    height: auto;
-    display: block;
+    width: 100px;
+    border: 1px solid #6a0dad;
+    border-radius: 50%;
+    padding: 4px;
+    background-color: white;
+    box-shadow: 0 2px 6px rgba(106, 13, 173, 0.2);
 }
 
+/* Main Container */
+.container {
+    max-width: 900px;
+    margin: auto;
+    background-color: rgba(255, 222, 238, 0.95);
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #6a0dad;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-style: italic;
+    text-align: center;
+    color: #444;
+    margin: 5px 0;
+}
+
+/* College Image */
+.college-image {
+    display: block;
+    margin: 25px auto;
+    width: 90%;
+    max-width: 600px;
+    border: 1px solid #6a0dad;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(106, 13, 173, 0.1);
+}
+
+/* Paragraph Block */
+.university-info {
+    text-align: justify;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #fff1fb;
+    border-left: 5px solid #6a0dad;
+    border-radius: 6px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Hobbies Section */
+.hobbies {
+    margin-top: 30px;
+    padding: 15px 20px;
+    background-color: #f4f0fc;
+    border: 1px solid #6a0dad;
+    border-radius: 8px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.hobbies h3 {
+    color: #6a0dad;
+    margin-bottom: 12px;
+}
+
+.hobbies ul {
+    list-style-type: circle;
+    padding-left: 0;
+}
+
+.hobbies li {
+    font-weight: bold;
+    font-style: italic;
+    color: #4b0082;
+    margin: 6px 0;
+}
